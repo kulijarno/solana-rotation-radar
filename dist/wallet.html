@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wallet exposure — Solana Rotation Radar</title>
+<meta name="description" content="Read any Solana wallet and see which narratives its tokens belong to.">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="index.html"><span class="dot"></span>Solana Rotation Radar</a>
+  <nav>
+    <a href="index.html">Board</a>
+    <a href="wallet.html">Wallet exposure</a>
+    <a href="method.html">Method</a>
+  </nav>
+</header>
+<main>
+  <h1>Wallet exposure</h1>
+  <p class="lede">Paste a Solana address. The page reads its token accounts from Solana mainnet RPC, matches the mints against the 158 tracked tokens, and shows which narratives the wallet is actually exposed to.</p>
+  <section class="controls">
+    <input id="addr" type="text" placeholder="Solana address, e.g. 4fQg…Tcxa" aria-label="Solana address" spellcheck="false">
+    <button id="go" class="primary">Read wallet</button>
+    <span class="hint" id="wstatus"></span>
+  </section>
+  <section id="wout" class="board"></section>
+</main>
+<footer class="site">
+  <p><strong>Data:</strong> CoinGecko API (market caps, 24h/7d/30d changes) and Solana mainnet RPC (epoch, validators, throughput, supply). Prices and market caps are point-in-time and refresh when the snapshot is rebuilt.</p>
+  <p>Attribution: market data by <a href="https://www.coingecko.com/en/api">CoinGecko API</a>. Built for the Long Tail hackathon by CoinGecko and Superteam. Not financial advice.</p>
+  <p class="muted">Snapshot 2026-12-11 18:58 UTC · 8 narratives · 480 tokens tracked</p>
+</footer>
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

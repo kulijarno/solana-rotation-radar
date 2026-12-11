@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Method — Solana Rotation Radar</title>
+<meta name="description" content="How the rotation board is calculated, and what it cannot tell you.">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="index.html"><span class="dot"></span>Solana Rotation Radar</a>
+  <nav>
+    <a href="index.html">Board</a>
+    <a href="wallet.html">Wallet exposure</a>
+    <a href="method.html">Method</a>
+  </nav>
+</header>
+<main>
+  <h1>Method</h1>
+  <p class="lede">Every number on the board comes from two live sources and one formula. This page states both, so the board can be argued with.</p>
+  <section class="panel">
+    <h2>Data</h2>
+    <ul class="list">
+      <li><strong>CoinGecko API</strong> — <code>/coins/categories</code> to resolve each narrative to a CoinGecko category id, <code>/coins/markets</code> per category for the top 60 tokens by market cap with 24h, 7d and 30d price changes, <code>/global</code> for market context, and <code>/simple/price</code> for SOL.</li>
+      <li><strong>Solana mainnet RPC</strong> — <code>getEpochInfo</code>, <code>getVoteAccounts</code>, <code>getSupply</code> and <code>getRecentPerformanceSamples</code> for the onchain pulse: epoch, validator counts, active stake, supply and throughput.</li>
+    </ul>
+  </section>
+  <section class="panel">
+    <h2>The share calculation</h2>
+    <p>For each narrative <em>n</em> and each window (24h, 7d, 30d):</p>
+    <ol class="list">
+      <li>Tracked market cap now: <code>M(n) = Σ market_cap</code> over the narrative's tracked tokens.</li>
+      <li>Tracked market cap at the start of the window: <code>M₀(n) = Σ market_cap / (1 + change)</code>, token by token, using that token's own change over the window.</li>
+      <li>Share now: <code>s(n) = M(n) / Σ M</code>; share then: <code>s₀(n) = M₀(n) / Σ M₀</code>.</li>
+      <li>Rotation: <code>Δ(n) = s(n) − s₀(n)</code>, reported in percentage points.</li>
+    </ol>
+    <p>The board sorts by Δ, so the top row is the narrative that took the most share from the others in that window. A narrative can be up in dollars and still lose share; that is the point of measuring share instead of price.</p>
+  </section>
+  <section class="panel">
+    <h2>What it cannot tell you</h2>
+    <ul class="list">
+      <li><strong>It is a tracked universe, not the whole market.</strong> Only the top 60 tokens per narrative by market cap are counted, so share means "share of the tracked set". A token outside the top 60 is invisible to the board.</li>
+      <li><strong>Implied past market caps are derived, not historical.</strong> <code>M₀</code> is back-solved from today's market cap and the token's price change, so it assumes supply did not move much over the window. Tokens with large emissions or burns drift.</li>
+      <li><strong>Categories overlap.</strong> A token can sit in two CoinGecko categories, so the narratives are not mutually exclusive and shares can sum oddly at the edges.</li>
+      <li><strong>Not a forecast.</strong> The board describes what already rotated. It does not predict the next rotation, and it is not financial advice.</li>
+    </ul>
+  </section>
+  <section class="panel">
+    <h2>Reproduce it</h2>
+    <pre><code>npm run fetch   # CoinGecko + Solana RPC into data/snapshot.json
+npm run build   # renders this site into dist/
+npm run serve   # http://localhost:4173</code></pre>
+    <p>With <code>COINGECKO_API_KEY</code> set in <code>.env</code> the fetcher uses the CoinGecko pro API; without it, the public API and slower polling.</p>
+  </section>
+</main>
+<footer class="site">
+  <p><strong>Data:</strong> CoinGecko API (market caps, 24h/7d/30d changes) and Solana mainnet RPC (epoch, validators, throughput, supply). Prices and market caps are point-in-time and refresh when the snapshot is rebuilt.</p>
+  <p>Attribution: market data by <a href="https://www.coingecko.com/en/api">CoinGecko API</a>. Built for the Long Tail hackathon by CoinGecko and Superteam. Not financial advice.</p>
+  <p class="muted">Snapshot 2026-12-11 18:58 UTC · 8 narratives · 480 tokens tracked</p>
+</footer>
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

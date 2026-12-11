@@ -1,0 +1,15 @@
+{
+  "name": "solana-rotation-radar",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "Which Solana narratives are gaining market share, built on CoinGecko API data and Solana onchain data.",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "fetch": "node scripts/fetch-data.mjs",
+    "build": "node scripts/build.mjs",
+    "serve": "node scripts/serve.mjs",
+    "all": "node scripts/fetch-data.mjs && node scripts/build.mjs"
+  }
+}
