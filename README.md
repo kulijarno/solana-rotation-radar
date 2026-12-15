@@ -2,7 +2,9 @@
 
 Which Solana narratives are actually gaining capital, measured as **share of a tracked universe** rather than price.
 
-Live board: one row per narrative (RWA, DeFi, AI & Agents, DePIN, Memecoins, Solana Memecoins, Gaming, Liquid Staking), ranked by the change in its share of tracked market cap over 24 hours, 7 days or 30 days. Each row opens a detail page with the tokens inside that narrative. A separate page reads any Solana wallet and shows which narratives its tokens are exposed to.
+**Live board:** https://kulijarno.github.io/solana-rotation-radar/ · **Demo (89s):** [screenshots/demo.mp4](screenshots/demo.mp4)
+
+The board has one row per narrative (RWA, DeFi, AI & Agents, DePIN, Memecoins, Solana Memecoins, Gaming, Liquid Staking), ranked by the change in its share of tracked market cap over 24 hours, 7 days or 30 days. Each row opens a detail page with the tokens inside that narrative. A separate page reads any Solana wallet and shows which narratives its tokens are exposed to.
 
 Built for the **Long Tail** hackathon by CoinGecko API and Superteam, entered in the **Analytics, Data & Media** track.
 
