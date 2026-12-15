@@ -1,0 +1,584 @@
+{
+  "generatedAt": "2026-12-11T18:58:39.326Z",
+  "stamp": "2026-12-11 18:58 UTC",
+  "windows": [
+    {
+      "key": "24h",
+      "label": "24 hours"
+    },
+    {
+      "key": "7d",
+      "label": "7 days"
+    },
+    {
+      "key": "30d",
+      "label": "30 days"
+    }
+  ],
+  "boards": {
+    "24h": [
+      {
+        "key": "lst",
+        "label": "Liquid Staking",
+        "id": "liquid-staking",
+        "shareNow": 0.1833752853289815,
+        "sharePast": 0.1822243730395024,
+        "deltaPp": 0.11509122894791113,
+        "mcapNow": 39772889885,
+        "mcapChangePct": 0.12632899999960312,
+        "coins": 60,
+        "mover": {
+          "symbol": "LISTA",
+          "name": "Lista DAO",
+          "chg": 2.73308
+        },
+        "haystack": "steth lido staked ether wsteth wrapped steth wbeth wrapped beacon eth strx staked trx sn0 staked tao (root) susde ethena staked usde clbtc clbtc jitosol jito staked sol khype kinetiq staked hype m-btc merlin's seal btc bnsol binance staked sol reth rocket pool eth busd0 bond usd0 lseth liquid staked eth susdai staked usdai meth mantle staked ether prime hastra prime dsol drift staked sol cbeth coinbase wrapped staked eth jupsol jupiter staked sol dfdvsol dfdv staked sol stkaave staked aave lbtc lombard btc oseth stakewise staked eth liquideth ether.fi liquid eth savax benqi liquid staked avax sthype staked hype msol marinade staked sol eeth ether.fi staked eth inf sanctum infinity psol phantom staked sol sena ethena staked ena frxeth frax ether susd1+ staked usd1+ vsol the vault staked sol jsol jpool staked sol unibtc universal btc ethx stader ethx sfrxeth staked frax ether cdceth crypto.com staked eth sbtc sbtc bbsol bybit staked sol bsol blazestake staked sol stcusd staked cap usd oeth origin ether xsolvbtc solv protocol staked btc gtsol gate staked sol susdx staked axis usd susn staked usn teth treehouse eth hasui haedal staked sui stxrp firelight staked xrp lista lista dao asbnb aster staked bnb susdat saturn susdat hsol helius staked sol sfrxusd frax staked frxusd kmhype kinetiq markets hype vkhype kinetiq earn vault stbtc lorenzo stbtc",
+        "laggard": {
+          "symbol": "M-BTC",
+          "name": "Merlin's Seal BTC",
+          "chg": -10.74738
+        }
+      },
+      {
+        "key": "defi",
+        "label": "DeFi",
+        "id": "decentralized-finance-defi",
+        "shareNow": 0.3353251101351757,
+        "sharePast": 0.33505133726265945,
+        "deltaPp": 0.02737728725162314,
+        "mcapNow": 72729804658,
+        "mcapChangePct": -0.42079013317636305,
+        "coins": 60,
+        "mover": {
+          "symbol": "BTW",
+          "name": "Bitway",
+          "chg": 68.45571
+        },
+        "haystack": "hype hyperliquid steth lido staked ether wsteth wrapped steth link chainlink dai dai btw bitway uni uniswap eursafo spiko amundi overnight swap fund (eur) aave aave ena ethena rain rain jst just ondo ondo aster aster sky sky morpho morpho pump pump.fun jup jupiter syrupusdc syrupusdc jlp jupiter perpetuals liquidity provider token bnsol binance staked sol inj injective cake pancakeswap lit lighter pstusdc payfi strategy token usdc susdai staked usdai ethfi ether.fi pyth pyth network ray raydium drv derive safo spiko amundi overnight swap fund syrupusdg syrupusdg aero aero sun sun token ohm olympus frax legacy frax dollar lunc terra luna classic stkaave staked aave cap cap crv curve dao oseth stakewise staked eth sei sei gno gnosis ff falcon finance pendle pendle ldo lido dao rune thorchain vsn vision tbtc tbtc zbcn zebec network cbxrp coinbase wrapped xrp crvusd crvusd msol marinade staked sol iota iota earneth lido earn eth comp compound kmno kamino o o1.exchange auto hastra auto met meteora",
+        "laggard": {
+          "symbol": "RAIN",
+          "name": "Rain",
+          "chg": -16.33785
+        }
+      },
+      {
+        "key": "depin",
+        "label": "DePIN",
+        "id": "depin",
+        "shareNow": 0.028675810831308848,
+        "sharePast": 0.02840915819497711,
+        "deltaPp": 0.026665263633173647,
+        "mcapNow": 6219594230,
+        "mcapChangePct": 0.43181176384960995,
+        "coins": 60,
+        "mover": {
+          "symbol": "SLC",
+          "name": "Silencio",
+          "chg": 13.4305
+        },
+        "haystack": "tao bittensor render render bdx beldex btt bittorrent fil filecoin grass grass grt the graph geod geodnet jasmy jasmycoin zbcn zebec network ar arweave iota iota theta theta network akt akash network trac origintrail sn51 lium glm golem aioz aioz network icnt impossible cloud network token lpt livepeer ath aethir hot holo peaq peaq acu acurast tfuel theta fuel hnt helium xpin xpin network iotx iotex xyo xyo network io io.net srx storx space spacecoin nos nosana ankr ankr network bless bless rlc iexec rlc sc siacoin pod dolphin ocean ocean protocol powr powerledger pha phala mvl mvl auki auki xch chia sogni sogni ai slc silencio flux flux nym nym star starpower wmtx world mobile token ao ao computer anyone anyone protocol evr evernode jct janction iag iagon pokt pocket network natix natix network bzz swarm rad radworks lava lava network",
+        "laggard": {
+          "symbol": "IOTX",
+          "name": "IoTeX",
+          "chg": -13.23703
+        }
+      },
+      {
+        "key": "memes",
+        "label": "Memecoins",
+        "id": "meme-token",
+        "shareNow": 0.07314540618687909,
+        "sharePast": 0.07291457562036802,
+        "deltaPp": 0.023083056651107547,
+        "mcapNow": 15864756151,
+        "mcapChangePct": -0.18710338433105544,
+        "coins": 60,
+        "mover": {
+          "symbol": "CASINO",
+          "name": "no crying in the casino",
+          "chg": 923.15806
+        },
+        "haystack": "doge dogecoin shib shiba inu pepe pepe m memecore 币安人生 币安人生 (binancelife) apepe ape and pepe trump official trump spx spx6900 pengu pudgy penguins bonk bonk floki floki doge binance-peg dogecoin wif dogwifhat coco coco yzy yzy b buildon useless useless coin npc non-playable coin cheems cheems token dog dog (bitcoin) fartcoin fartcoin bananas31 banana for scale ban comedian cashcat cash cat ordi ordi melania melania meme marscoin marscoin mhorse meme horse babydoge baby doge coin moolah moolah 牛来 牛来 (niu lai) turbo turbo purr purr lobo lobo•the•wolf•pup shib binance-peg shib gohome gohome bome book of meme toshi toshi mubarak mubarak brett brett gekko gekko snek snek nyc nyc moodeng moo deng mog mog coin popcat popcat casino no crying in the casino not notcoin pnut peanut the squirrel meme memecoin hundred hundred mew cat in a dogs world rekt rekt zerebro zerebro america america party lion loaded lions people constitutiondao giggle giggle fund troll troll crabai claude crab",
+        "laggard": {
+          "symbol": "MOOLAH",
+          "name": "Moolah",
+          "chg": -9.85581
+        }
+      },
+      {
+        "key": "gaming",
+        "label": "Gaming",
+        "id": "gaming",
+        "shareNow": 0.010433814943003647,
+        "sharePast": 0.0102654873357123,
+        "deltaPp": 0.01683276072913468,
+        "mcapNow": 2263025642,
+        "mcapChangePct": 1.129419383290342,
+        "coins": 60,
+        "mover": {
+          "symbol": "$INF8",
+          "name": "Infinity Gaming",
+          "chg": 144.16383
+        },
+        "haystack": "beam beam geod geodnet floki floki gomining gomining token rlb rollbit coin mana decentraland axs axie infinity sand the sandbox imx immutable super superverse gala gala one onechain ape apecoin form four wemix wemix pybobo capybobo $inf8 infinity gaming babydoge baby doge coin omi ecomi pc pentagon chain aria aria.ai enj enjin coin dep deapcoin unp unipoly not notcoin ron ronin cati catizen nxpc nexpace moca moca network lion loaded lions zylo zylo ecosystem bora bora power power protocol mplx metaplex take overtake portal portal ygg yield guild games beat audiera ilv illuvium carv carv gama gama token waxp wax skl skale gmt gmt game gamebuild slp smooth love potion bigtime big time hunt hunt verse verse world idle idlemine $jpt jackpotter deod decentrawood lqr laqira protocol grnd superwalk grnd xai xai wod world of dypians numi numine token ace fusionist alice my neighbor alice spcm spacem world",
+        "laggard": {
+          "symbol": "POWER",
+          "name": "Power Protocol",
+          "chg": -18.11926
+        }
+      },
+      {
+        "key": "solana-meme",
+        "label": "Solana Memecoins",
+        "id": "solana-meme-coins",
+        "shareNow": 0.007027703269606472,
+        "sharePast": 0.006972584483681529,
+        "deltaPp": 0.0055118785924943015,
+        "mcapNow": 1524262486,
+        "mcapChangePct": 0.2844475933911905,
+        "coins": 60,
+        "mover": {
+          "symbol": "PONKE",
+          "name": "PONKE",
+          "chg": 71.13118
+        },
+        "haystack": "trump official trump pengu pudgy penguins bonk bonk wif dogwifhat useless useless coin dog dog (bitcoin) fartcoin fartcoin ban comedian melania melania meme babydoge baby doge coin bome book of meme moodeng moo deng popcat popcat pnut peanut the squirrel mew cat in a dogs world zerebro zerebro troll troll neet not in employment, education, or training birb moonbirds zcat anonymous cat si super inu spcx69 spcx69 act act i the ai prophecy giga gigachad ponke ponke tdccp tdccp theros theros $cwif catwifhat harold harold pippin pippin goat goatseus maximus $fartboy fartboy jobcoin jobcoin ansem the black bull bert bertram the pomeranian chillguy just a chill guy vine vine pepecoin pepecoin bink big dog fink slerf slerf [old] buttcoin buttcoin clash georgeplaysclashroyale ufd unicorn fart dust mcdull mcdull (meme) wen wen bobo bobo aura aura sosana sosana caw crow with knife gold stairway to gold fo official fo would would xcat pumpstop gback giveback purpe purple pepe knots knots job dogwifjob cbucks cartoon money daddy daddy tate fwog fwog",
+        "laggard": {
+          "symbol": "USELESS",
+          "name": "Useless Coin",
+          "chg": -8.30661
+        }
+      },
+      {
+        "key": "ai",
+        "label": "AI & Agents",
+        "id": "artificial-intelligence",
+        "shareNow": 0.06575818933833248,
+        "sharePast": 0.06677894331194999,
+        "deltaPp": -0.10207539736175053,
+        "mcapNow": 14262517541,
+        "mcapChangePct": -2.0229724981459474,
+        "coins": 60,
+        "mover": {
+          "symbol": "TAG",
+          "name": "TAGGER",
+          "chg": 24.11334
+        },
+        "haystack": "near near protocol tao bittensor pieverse pieverse vvv venice token sn0 staked tao (root) icp internet computer pearl pearl render render grass grass kite kite ub unibase fet artificial superintelligence alliance sent sentient virtual virtuals protocol grt the graph ar arweave q quack ai theta theta network akt akash network trac origintrail sn51 lium tag tagger awe awe network glm golem aioz aioz network eigen eigencloud (prev. eigenlayer) diem diem egld multiversx allo allora sn64 chutes lpt livepeer ath aethir wal walrus 0g 0g zeta zetachain aiot okzoo sn4 targon acu acurast tfuel theta fuel arkm arkham zig zig finance fxnw fastx network token qubic qubic coai chainopera ai elsa heyelsa iotx iotex opg opengradient velvet velvet io io.net vanta vanta network holo holoworld sn53 engy vr victoria vr nos nosana kaito kaito sn120 affine swarm swarm engine ccd concordium arc ai rig complex rlc iexec rlc",
+        "laggard": {
+          "symbol": "KITE",
+          "name": "Kite",
+          "chg": -21.29547
+        }
+      },
+      {
+        "key": "rwa",
+        "label": "RWA & Tokenized Stocks",
+        "id": "real-world-assets-rwa",
+        "shareNow": 0.2962586799667123,
+        "sharePast": 0.29738354075114926,
+        "deltaPp": -0.11248607844369651,
+        "mcapNow": 64256553628,
+        "mcapChangePct": -0.8784439605965311,
+        "coins": 60,
+        "mover": {
+          "symbol": "SOXLB",
+          "name": "Semicon Bull 3X ETF (bStocks Tokenized ETF)",
+          "chg": 8.53852
+        },
+        "haystack": "figr_heloc figure heloc link chainlink xlm stellar xaut tether gold usyc circle usyc usdy ondo us dollar yield eursafo spiko amundi overnight swap fund (eur) buidl blackrock usd institutional digital liquidity fund qnt quant paxg pax gold ondo ondo algo algorand ustb invesco short duration us government securities fund jaaa janus henderson anemoy aaa clo fund inj injective eutbl spiko eu t-bills money market fund xdc xdc network hash provenance blockchain kau kinesis gold ousg ondo short-term u.s. government bond fund safo spiko amundi overnight swap fund onyc onre tokenized reinsurance ylds ylds pc0000031 tradable na rent financing platform sstn usat usat nvdab nvidia (bstocks tokenized stock) ustbl spiko us t-bills money market fund nopal nest blackopal liquidstone ii vault pc0000033 tradable apac diversified finance provider sstn kag kinesis silver pc0000097 tradable latam fintech sstn zbcn zebec network spcxb spacex (bstocks tokenized stock) nvdax nvidia xstock thbill theo short duration us treasury fund cards collector crypt pc0000023 tradable singapore fintech ssl alfw alpha bulgaria warrants crclb circle internet group (bstocks tokenized stock) pc0000085 tradable latam middle-market lender sstl stac securitize tokenized aaa clo fund xaut0 tether gold tokens pc0000015 tradable na third party online merchant sstn crclx circle xstock pc0000077 tradable singapore fintech ssl strcx strategy pp variable xstock trac origintrail spcxx spacex xstock spyx sp500 xstock pc0000019 tradable north america pos lender sstn googlb alphabet (bstocks tokenized stock) syrup maple finance qqqx nasdaq xstock mstrx microstrategy xstock pc0000101 tradable na post-settlement legal financing receivables acred apollo diversified credit securitize fund ggbr goldfish gold gbpsafo spiko amundi overnight swap fund (gbp) soxlb semicon bull 3x etf (bstocks tokenized etf) usdon ondo u.s. dollar token",
+        "laggard": {
+          "symbol": "SYRUP",
+          "name": "Maple Finance",
+          "chg": -9.8673
+        }
+      }
+    ],
+    "7d": [
+      {
+        "key": "rwa",
+        "label": "RWA & Tokenized Stocks",
+        "id": "real-world-assets-rwa",
+        "shareNow": 0.2962586799667123,
+        "sharePast": 0.2896228148991935,
+        "deltaPp": 0.6635865067518787,
+        "mcapNow": 64256553628,
+        "mcapChangePct": -3.14664867859904,
+        "coins": 60,
+        "mover": {
+          "symbol": "XLM",
+          "name": "Stellar",
+          "chg": 10.0645
+        },
+        "haystack": "figr_heloc figure heloc link chainlink xlm stellar xaut tether gold usyc circle usyc usdy ondo us dollar yield eursafo spiko amundi overnight swap fund (eur) buidl blackrock usd institutional digital liquidity fund qnt quant paxg pax gold ondo ondo algo algorand ustb invesco short duration us government securities fund jaaa janus henderson anemoy aaa clo fund inj injective eutbl spiko eu t-bills money market fund xdc xdc network hash provenance blockchain kau kinesis gold ousg ondo short-term u.s. government bond fund safo spiko amundi overnight swap fund onyc onre tokenized reinsurance ylds ylds pc0000031 tradable na rent financing platform sstn usat usat nvdab nvidia (bstocks tokenized stock) ustbl spiko us t-bills money market fund nopal nest blackopal liquidstone ii vault pc0000033 tradable apac diversified finance provider sstn kag kinesis silver pc0000097 tradable latam fintech sstn zbcn zebec network spcxb spacex (bstocks tokenized stock) nvdax nvidia xstock thbill theo short duration us treasury fund cards collector crypt pc0000023 tradable singapore fintech ssl alfw alpha bulgaria warrants crclb circle internet group (bstocks tokenized stock) pc0000085 tradable latam middle-market lender sstl stac securitize tokenized aaa clo fund xaut0 tether gold tokens pc0000015 tradable na third party online merchant sstn crclx circle xstock pc0000077 tradable singapore fintech ssl strcx strategy pp variable xstock trac origintrail spcxx spacex xstock spyx sp500 xstock pc0000019 tradable north america pos lender sstn googlb alphabet (bstocks tokenized stock) syrup maple finance qqqx nasdaq xstock mstrx microstrategy xstock pc0000101 tradable na post-settlement legal financing receivables acred apollo diversified credit securitize fund ggbr goldfish gold gbpsafo spiko amundi overnight swap fund (gbp) soxlb semicon bull 3x etf (bstocks tokenized etf) usdon ondo u.s. dollar token",
+        "laggard": {
+          "symbol": "INJ",
+          "name": "Injective",
+          "chg": -19.6702
+        }
+      },
+      {
+        "key": "defi",
+        "label": "DeFi",
+        "id": "decentralized-finance-defi",
+        "shareNow": 0.3353251101351757,
+        "sharePast": 0.3340974462603125,
+        "deltaPp": 0.12276638748631719,
+        "mcapNow": 72729804658,
+        "mcapChangePct": -4.968133456126256,
+        "coins": 60,
+        "mover": {
+          "symbol": "BTW",
+          "name": "Bitway",
+          "chg": 57.8712
+        },
+        "haystack": "hype hyperliquid steth lido staked ether wsteth wrapped steth link chainlink dai dai btw bitway uni uniswap eursafo spiko amundi overnight swap fund (eur) aave aave ena ethena rain rain jst just ondo ondo aster aster sky sky morpho morpho pump pump.fun jup jupiter syrupusdc syrupusdc jlp jupiter perpetuals liquidity provider token bnsol binance staked sol inj injective cake pancakeswap lit lighter pstusdc payfi strategy token usdc susdai staked usdai ethfi ether.fi pyth pyth network ray raydium drv derive safo spiko amundi overnight swap fund syrupusdg syrupusdg aero aero sun sun token ohm olympus frax legacy frax dollar lunc terra luna classic stkaave staked aave cap cap crv curve dao oseth stakewise staked eth sei sei gno gnosis ff falcon finance pendle pendle ldo lido dao rune thorchain vsn vision tbtc tbtc zbcn zebec network cbxrp coinbase wrapped xrp crvusd crvusd msol marinade staked sol iota iota earneth lido earn eth comp compound kmno kamino o o1.exchange auto hastra auto met meteora",
+        "laggard": {
+          "symbol": "FF",
+          "name": "Falcon Finance",
+          "chg": -47.83
+        }
+      },
+      {
+        "key": "gaming",
+        "label": "Gaming",
+        "id": "gaming",
+        "shareNow": 0.010433814943003647,
+        "sharePast": 0.010163459863423853,
+        "deltaPp": 0.027035507957979404,
+        "mcapNow": 2263025642,
+        "mcapChangePct": -2.797397510975763,
+        "coins": 60,
+        "mover": {
+          "symbol": "PORTAL",
+          "name": "Portal",
+          "chg": 94.706
+        },
+        "haystack": "beam beam geod geodnet floki floki gomining gomining token rlb rollbit coin mana decentraland axs axie infinity sand the sandbox imx immutable super superverse gala gala one onechain ape apecoin form four wemix wemix pybobo capybobo $inf8 infinity gaming babydoge baby doge coin omi ecomi pc pentagon chain aria aria.ai enj enjin coin dep deapcoin unp unipoly not notcoin ron ronin cati catizen nxpc nexpace moca moca network lion loaded lions zylo zylo ecosystem bora bora power power protocol mplx metaplex take overtake portal portal ygg yield guild games beat audiera ilv illuvium carv carv gama gama token waxp wax skl skale gmt gmt game gamebuild slp smooth love potion bigtime big time hunt hunt verse verse world idle idlemine $jpt jackpotter deod decentrawood lqr laqira protocol grnd superwalk grnd xai xai wod world of dypians numi numine token ace fusionist alice my neighbor alice spcm spacem world",
+        "laggard": {
+          "symbol": "TAKE",
+          "name": "OVERTAKE",
+          "chg": -24.6901
+        }
+      },
+      {
+        "key": "depin",
+        "label": "DePIN",
+        "id": "depin",
+        "shareNow": 0.028675810831308848,
+        "sharePast": 0.02871018948041608,
+        "deltaPp": -0.0034378649107231346,
+        "mcapNow": 6219594230,
+        "mcapChangePct": -5.429434149466383,
+        "coins": 60,
+        "mover": {
+          "symbol": "IOTX",
+          "name": "IoTeX",
+          "chg": 71.9256
+        },
+        "haystack": "tao bittensor render render bdx beldex btt bittorrent fil filecoin grass grass grt the graph geod geodnet jasmy jasmycoin zbcn zebec network ar arweave iota iota theta theta network akt akash network trac origintrail sn51 lium glm golem aioz aioz network icnt impossible cloud network token lpt livepeer ath aethir hot holo peaq peaq acu acurast tfuel theta fuel hnt helium xpin xpin network iotx iotex xyo xyo network io io.net srx storx space spacecoin nos nosana ankr ankr network bless bless rlc iexec rlc sc siacoin pod dolphin ocean ocean protocol powr powerledger pha phala mvl mvl auki auki xch chia sogni sogni ai slc silencio flux flux nym nym star starpower wmtx world mobile token ao ao computer anyone anyone protocol evr evernode jct janction iag iagon pokt pocket network natix natix network bzz swarm rad radworks lava lava network",
+        "laggard": {
+          "symbol": "JCT",
+          "name": "Janction",
+          "chg": -41.1555
+        }
+      },
+      {
+        "key": "solana-meme",
+        "label": "Solana Memecoins",
+        "id": "solana-meme-coins",
+        "shareNow": 0.007027703269606472,
+        "sharePast": 0.007162751591522509,
+        "deltaPp": -0.013504832191603682,
+        "mcapNow": 1524262486,
+        "mcapChangePct": -7.101250990058949,
+        "coins": 60,
+        "mover": {
+          "symbol": "ACT",
+          "name": "Act I The AI Prophecy",
+          "chg": 60.2926
+        },
+        "haystack": "trump official trump pengu pudgy penguins bonk bonk wif dogwifhat useless useless coin dog dog (bitcoin) fartcoin fartcoin ban comedian melania melania meme babydoge baby doge coin bome book of meme moodeng moo deng popcat popcat pnut peanut the squirrel mew cat in a dogs world zerebro zerebro troll troll neet not in employment, education, or training birb moonbirds zcat anonymous cat si super inu spcx69 spcx69 act act i the ai prophecy giga gigachad ponke ponke tdccp tdccp theros theros $cwif catwifhat harold harold pippin pippin goat goatseus maximus $fartboy fartboy jobcoin jobcoin ansem the black bull bert bertram the pomeranian chillguy just a chill guy vine vine pepecoin pepecoin bink big dog fink slerf slerf [old] buttcoin buttcoin clash georgeplaysclashroyale ufd unicorn fart dust mcdull mcdull (meme) wen wen bobo bobo aura aura sosana sosana caw crow with knife gold stairway to gold fo official fo would would xcat pumpstop gback giveback purpe purple pepe knots knots job dogwifjob cbucks cartoon money daddy daddy tate fwog fwog",
+        "laggard": {
+          "symbol": "FARTCOIN",
+          "name": "Fartcoin",
+          "chg": -24.9926
+        }
+      },
+      {
+        "key": "ai",
+        "label": "AI & Agents",
+        "id": "artificial-intelligence",
+        "shareNow": 0.06575818933833248,
+        "sharePast": 0.0674163509223015,
+        "deltaPp": -0.16581615839690172,
+        "mcapNow": 14262517541,
+        "mcapChangePct": -7.644886931252303,
+        "coins": 60,
+        "mover": {
+          "symbol": "IOTX",
+          "name": "IoTeX",
+          "chg": 71.9256
+        },
+        "haystack": "near near protocol tao bittensor pieverse pieverse vvv venice token sn0 staked tao (root) icp internet computer pearl pearl render render grass grass kite kite ub unibase fet artificial superintelligence alliance sent sentient virtual virtuals protocol grt the graph ar arweave q quack ai theta theta network akt akash network trac origintrail sn51 lium tag tagger awe awe network glm golem aioz aioz network eigen eigencloud (prev. eigenlayer) diem diem egld multiversx allo allora sn64 chutes lpt livepeer ath aethir wal walrus 0g 0g zeta zetachain aiot okzoo sn4 targon acu acurast tfuel theta fuel arkm arkham zig zig finance fxnw fastx network token qubic qubic coai chainopera ai elsa heyelsa iotx iotex opg opengradient velvet velvet io io.net vanta vanta network holo holoworld sn53 engy vr victoria vr nos nosana kaito kaito sn120 affine swarm swarm engine ccd concordium arc ai rig complex rlc iexec rlc",
+        "laggard": {
+          "symbol": "FET",
+          "name": "Artificial Superintelligence Alliance",
+          "chg": -22.9277
+        }
+      },
+      {
+        "key": "memes",
+        "label": "Memecoins",
+        "id": "meme-token",
+        "shareNow": 0.07314540618687909,
+        "sharePast": 0.07550755916543893,
+        "deltaPp": -0.23621529785598366,
+        "mcapNow": 15864756151,
+        "mcapChangePct": -8.278116594813334,
+        "coins": 60,
+        "mover": {
+          "symbol": "BANANAS31",
+          "name": "Banana For Scale",
+          "chg": 18.3405
+        },
+        "haystack": "doge dogecoin shib shiba inu pepe pepe m memecore 币安人生 币安人生 (binancelife) apepe ape and pepe trump official trump spx spx6900 pengu pudgy penguins bonk bonk floki floki doge binance-peg dogecoin wif dogwifhat coco coco yzy yzy b buildon useless useless coin npc non-playable coin cheems cheems token dog dog (bitcoin) fartcoin fartcoin bananas31 banana for scale ban comedian cashcat cash cat ordi ordi melania melania meme marscoin marscoin mhorse meme horse babydoge baby doge coin moolah moolah 牛来 牛来 (niu lai) turbo turbo purr purr lobo lobo•the•wolf•pup shib binance-peg shib gohome gohome bome book of meme toshi toshi mubarak mubarak brett brett gekko gekko snek snek nyc nyc moodeng moo deng mog mog coin popcat popcat casino no crying in the casino not notcoin pnut peanut the squirrel meme memecoin hundred hundred mew cat in a dogs world rekt rekt zerebro zerebro america america party lion loaded lions people constitutiondao giggle giggle fund troll troll crabai claude crab",
+        "laggard": {
+          "symbol": "FARTCOIN",
+          "name": "Fartcoin",
+          "chg": -24.9926
+        }
+      },
+      {
+        "key": "lst",
+        "label": "Liquid Staking",
+        "id": "liquid-staking",
+        "shareNow": 0.1833752853289815,
+        "sharePast": 0.18731942781739105,
+        "deltaPp": -0.39441424884095466,
+        "mcapNow": 39772889885,
+        "mcapChangePct": -7.309693200751344,
+        "coins": 60,
+        "mover": {
+          "symbol": "STKAAVE",
+          "name": "Staked Aave",
+          "chg": 2.5348
+        },
+        "haystack": "steth lido staked ether wsteth wrapped steth wbeth wrapped beacon eth strx staked trx sn0 staked tao (root) susde ethena staked usde clbtc clbtc jitosol jito staked sol khype kinetiq staked hype m-btc merlin's seal btc bnsol binance staked sol reth rocket pool eth busd0 bond usd0 lseth liquid staked eth susdai staked usdai meth mantle staked ether prime hastra prime dsol drift staked sol cbeth coinbase wrapped staked eth jupsol jupiter staked sol dfdvsol dfdv staked sol stkaave staked aave lbtc lombard btc oseth stakewise staked eth liquideth ether.fi liquid eth savax benqi liquid staked avax sthype staked hype msol marinade staked sol eeth ether.fi staked eth inf sanctum infinity psol phantom staked sol sena ethena staked ena frxeth frax ether susd1+ staked usd1+ vsol the vault staked sol jsol jpool staked sol unibtc universal btc ethx stader ethx sfrxeth staked frax ether cdceth crypto.com staked eth sbtc sbtc bbsol bybit staked sol bsol blazestake staked sol stcusd staked cap usd oeth origin ether xsolvbtc solv protocol staked btc gtsol gate staked sol susdx staked axis usd susn staked usn teth treehouse eth hasui haedal staked sui stxrp firelight staked xrp lista lista dao asbnb aster staked bnb susdat saturn susdat hsol helius staked sol sfrxusd frax staked frxusd kmhype kinetiq markets hype vkhype kinetiq earn vault stbtc lorenzo stbtc",
+        "laggard": {
+          "symbol": "M-BTC",
+          "name": "Merlin's Seal BTC",
+          "chg": -16.8571
+        }
+      }
+    ],
+    "30d": [
+      {
+        "key": "rwa",
+        "label": "RWA & Tokenized Stocks",
+        "id": "real-world-assets-rwa",
+        "shareNow": 0.2962586799667123,
+        "sharePast": 0.25760173670766606,
+        "deltaPp": 3.865694325904623,
+        "mcapNow": 64256553628,
+        "mcapChangePct": -10.809344987311231,
+        "coins": 60,
+        "mover": {
+          "symbol": "ALGO",
+          "name": "Algorand",
+          "chg": 13.7944
+        },
+        "haystack": "figr_heloc figure heloc link chainlink xlm stellar xaut tether gold usyc circle usyc usdy ondo us dollar yield eursafo spiko amundi overnight swap fund (eur) buidl blackrock usd institutional digital liquidity fund qnt quant paxg pax gold ondo ondo algo algorand ustb invesco short duration us government securities fund jaaa janus henderson anemoy aaa clo fund inj injective eutbl spiko eu t-bills money market fund xdc xdc network hash provenance blockchain kau kinesis gold ousg ondo short-term u.s. government bond fund safo spiko amundi overnight swap fund onyc onre tokenized reinsurance ylds ylds pc0000031 tradable na rent financing platform sstn usat usat nvdab nvidia (bstocks tokenized stock) ustbl spiko us t-bills money market fund nopal nest blackopal liquidstone ii vault pc0000033 tradable apac diversified finance provider sstn kag kinesis silver pc0000097 tradable latam fintech sstn zbcn zebec network spcxb spacex (bstocks tokenized stock) nvdax nvidia xstock thbill theo short duration us treasury fund cards collector crypt pc0000023 tradable singapore fintech ssl alfw alpha bulgaria warrants crclb circle internet group (bstocks tokenized stock) pc0000085 tradable latam middle-market lender sstl stac securitize tokenized aaa clo fund xaut0 tether gold tokens pc0000015 tradable na third party online merchant sstn crclx circle xstock pc0000077 tradable singapore fintech ssl strcx strategy pp variable xstock trac origintrail spcxx spacex xstock spyx sp500 xstock pc0000019 tradable north america pos lender sstn googlb alphabet (bstocks tokenized stock) syrup maple finance qqqx nasdaq xstock mstrx microstrategy xstock pc0000101 tradable na post-settlement legal financing receivables acred apollo diversified credit securitize fund ggbr goldfish gold gbpsafo spiko amundi overnight swap fund (gbp) soxlb semicon bull 3x etf (bstocks tokenized etf) usdon ondo u.s. dollar token",
+        "laggard": {
+          "symbol": "SOXLB",
+          "name": "Semicon Bull 3X ETF (bStocks Tokenized ETF)",
+          "chg": -50.2244
+        }
+      },
+      {
+        "key": "gaming",
+        "label": "Gaming",
+        "id": "gaming",
+        "shareNow": 0.010433814943003647,
+        "sharePast": 0.010805847119343206,
+        "deltaPp": -0.037203217633955885,
+        "mcapNow": 2263025642,
+        "mcapChangePct": -25.11732201758314,
+        "coins": 60,
+        "mover": {
+          "symbol": "PORTAL",
+          "name": "Portal",
+          "chg": 66.6119
+        },
+        "haystack": "beam beam geod geodnet floki floki gomining gomining token rlb rollbit coin mana decentraland axs axie infinity sand the sandbox imx immutable super superverse gala gala one onechain ape apecoin form four wemix wemix pybobo capybobo $inf8 infinity gaming babydoge baby doge coin omi ecomi pc pentagon chain aria aria.ai enj enjin coin dep deapcoin unp unipoly not notcoin ron ronin cati catizen nxpc nexpace moca moca network lion loaded lions zylo zylo ecosystem bora bora power power protocol mplx metaplex take overtake portal portal ygg yield guild games beat audiera ilv illuvium carv carv gama gama token waxp wax skl skale gmt gmt game gamebuild slp smooth love potion bigtime big time hunt hunt verse verse world idle idlemine $jpt jackpotter deod decentrawood lqr laqira protocol grnd superwalk grnd xai xai wod world of dypians numi numine token ace fusionist alice my neighbor alice spcm spacem world",
+        "laggard": {
+          "symbol": "APE",
+          "name": "ApeCoin",
+          "chg": -46.4948
+        }
+      },
+      {
+        "key": "solana-meme",
+        "label": "Solana Memecoins",
+        "id": "solana-meme-coins",
+        "shareNow": 0.007027703269606472,
+        "sharePast": 0.008177843956714956,
+        "deltaPp": -0.11501406871084838,
+        "mcapNow": 1524262486,
+        "mcapChangePct": -33.35437376249401,
+        "coins": 60,
+        "mover": {
+          "symbol": "SI",
+          "name": "Super Inu",
+          "chg": 215.3009
+        },
+        "haystack": "trump official trump pengu pudgy penguins bonk bonk wif dogwifhat useless useless coin dog dog (bitcoin) fartcoin fartcoin ban comedian melania melania meme babydoge baby doge coin bome book of meme moodeng moo deng popcat popcat pnut peanut the squirrel mew cat in a dogs world zerebro zerebro troll troll neet not in employment, education, or training birb moonbirds zcat anonymous cat si super inu spcx69 spcx69 act act i the ai prophecy giga gigachad ponke ponke tdccp tdccp theros theros $cwif catwifhat harold harold pippin pippin goat goatseus maximus $fartboy fartboy jobcoin jobcoin ansem the black bull bert bertram the pomeranian chillguy just a chill guy vine vine pepecoin pepecoin bink big dog fink slerf slerf [old] buttcoin buttcoin clash georgeplaysclashroyale ufd unicorn fart dust mcdull mcdull (meme) wen wen bobo bobo aura aura sosana sosana caw crow with knife gold stairway to gold fo official fo would would xcat pumpstop gback giveback purpe purple pepe knots knots job dogwifjob cbucks cartoon money daddy daddy tate fwog fwog",
+        "laggard": {
+          "symbol": "ANSEM",
+          "name": "The Black Bull",
+          "chg": -69.8862
+        }
+      },
+      {
+        "key": "ai",
+        "label": "AI & Agents",
+        "id": "artificial-intelligence",
+        "shareNow": 0.06575818933833248,
+        "sharePast": 0.067527134405707,
+        "deltaPp": -0.17689450673745166,
+        "mcapNow": 14262517541,
+        "mcapChangePct": -24.478852079209744,
+        "coins": 60,
+        "mover": {
+          "symbol": "PIEVERSE",
+          "name": "Pieverse",
+          "chg": 173.5582
+        },
+        "haystack": "near near protocol tao bittensor pieverse pieverse vvv venice token sn0 staked tao (root) icp internet computer pearl pearl render render grass grass kite kite ub unibase fet artificial superintelligence alliance sent sentient virtual virtuals protocol grt the graph ar arweave q quack ai theta theta network akt akash network trac origintrail sn51 lium tag tagger awe awe network glm golem aioz aioz network eigen eigencloud (prev. eigenlayer) diem diem egld multiversx allo allora sn64 chutes lpt livepeer ath aethir wal walrus 0g 0g zeta zetachain aiot okzoo sn4 targon acu acurast tfuel theta fuel arkm arkham zig zig finance fxnw fastx network token qubic qubic coai chainopera ai elsa heyelsa iotx iotex opg opengradient velvet velvet io io.net vanta vanta network holo holoworld sn53 engy vr victoria vr nos nosana kaito kaito sn120 affine swarm swarm engine ccd concordium arc ai rig complex rlc iexec rlc",
+        "laggard": {
+          "symbol": "EIGEN",
+          "name": "EigenCloud (prev. EigenLayer)",
+          "chg": -58.6222
+        }
+      },
+      {
+        "key": "depin",
+        "label": "DePIN",
+        "id": "depin",
+        "shareNow": 0.028675810831308848,
+        "sharePast": 0.031153088349970777,
+        "deltaPp": -0.24772775186619295,
+        "mcapNow": 6219594230,
+        "mcapChangePct": -28.61422864859816,
+        "coins": 60,
+        "mover": {
+          "symbol": "SOGNI",
+          "name": "Sogni AI",
+          "chg": 271.2667
+        },
+        "haystack": "tao bittensor render render bdx beldex btt bittorrent fil filecoin grass grass grt the graph geod geodnet jasmy jasmycoin zbcn zebec network ar arweave iota iota theta theta network akt akash network trac origintrail sn51 lium glm golem aioz aioz network icnt impossible cloud network token lpt livepeer ath aethir hot holo peaq peaq acu acurast tfuel theta fuel hnt helium xpin xpin network iotx iotex xyo xyo network io io.net srx storx space spacecoin nos nosana ankr ankr network bless bless rlc iexec rlc sc siacoin pod dolphin ocean ocean protocol powr powerledger pha phala mvl mvl auki auki xch chia sogni sogni ai slc silencio flux flux nym nym star starpower wmtx world mobile token ao ao computer anyone anyone protocol evr evernode jct janction iag iagon pokt pocket network natix natix network bzz swarm rad radworks lava lava network",
+        "laggard": {
+          "symbol": "JCT",
+          "name": "Janction",
+          "chg": -83.9263
+        }
+      },
+      {
+        "key": "memes",
+        "label": "Memecoins",
+        "id": "meme-token",
+        "shareNow": 0.07314540618687909,
+        "sharePast": 0.08037153168333598,
+        "deltaPp": -0.722612549645689,
+        "mcapNow": 15864756151,
+        "mcapChangePct": -29.419965298318264,
+        "coins": 60,
+        "mover": {
+          "symbol": "CRABAI",
+          "name": "Claude Crab",
+          "chg": 29.1505
+        },
+        "haystack": "doge dogecoin shib shiba inu pepe pepe m memecore 币安人生 币安人生 (binancelife) apepe ape and pepe trump official trump spx spx6900 pengu pudgy penguins bonk bonk floki floki doge binance-peg dogecoin wif dogwifhat coco coco yzy yzy b buildon useless useless coin npc non-playable coin cheems cheems token dog dog (bitcoin) fartcoin fartcoin bananas31 banana for scale ban comedian cashcat cash cat ordi ordi melania melania meme marscoin marscoin mhorse meme horse babydoge baby doge coin moolah moolah 牛来 牛来 (niu lai) turbo turbo purr purr lobo lobo•the•wolf•pup shib binance-peg shib gohome gohome bome book of meme toshi toshi mubarak mubarak brett brett gekko gekko snek snek nyc nyc moodeng moo deng mog mog coin popcat popcat casino no crying in the casino not notcoin pnut peanut the squirrel meme memecoin hundred hundred mew cat in a dogs world rekt rekt zerebro zerebro america america party lion loaded lions people constitutiondao giggle giggle fund troll troll crabai claude crab",
+        "laggard": {
+          "symbol": "FARTCOIN",
+          "name": "Fartcoin",
+          "chg": -52.1812
+        }
+      },
+      {
+        "key": "defi",
+        "label": "DeFi",
+        "id": "decentralized-finance-defi",
+        "shareNow": 0.3353251101351757,
+        "sharePast": 0.346045185698194,
+        "deltaPp": -1.0720075563018294,
+        "mcapNow": 72729804658,
+        "mcapChangePct": -24.849768818477692,
+        "coins": 60,
+        "mover": {
+          "symbol": "BTW",
+          "name": "Bitway",
+          "chg": 289.0623
+        },
+        "haystack": "hype hyperliquid steth lido staked ether wsteth wrapped steth link chainlink dai dai btw bitway uni uniswap eursafo spiko amundi overnight swap fund (eur) aave aave ena ethena rain rain jst just ondo ondo aster aster sky sky morpho morpho pump pump.fun jup jupiter syrupusdc syrupusdc jlp jupiter perpetuals liquidity provider token bnsol binance staked sol inj injective cake pancakeswap lit lighter pstusdc payfi strategy token usdc susdai staked usdai ethfi ether.fi pyth pyth network ray raydium drv derive safo spiko amundi overnight swap fund syrupusdg syrupusdg aero aero sun sun token ohm olympus frax legacy frax dollar lunc terra luna classic stkaave staked aave cap cap crv curve dao oseth stakewise staked eth sei sei gno gnosis ff falcon finance pendle pendle ldo lido dao rune thorchain vsn vision tbtc tbtc zbcn zebec network cbxrp coinbase wrapped xrp crvusd crvusd msol marinade staked sol iota iota earneth lido earn eth comp compound kmno kamino o o1.exchange auto hastra auto met meteora",
+        "laggard": {
+          "symbol": "RAIN",
+          "name": "Rain",
+          "chg": -52.2623
+        }
+      },
+      {
+        "key": "lst",
+        "label": "Liquid Staking",
+        "id": "liquid-staking",
+        "shareNow": 0.1833752853289815,
+        "sharePast": 0.19831763207906802,
+        "deltaPp": -1.4942346750086517,
+        "mcapNow": 39772889885,
+        "mcapChangePct": -28.29052699032356,
+        "coins": 60,
+        "mover": {
+          "symbol": "LISTA",
+          "name": "Lista DAO",
+          "chg": 3.2238
+        },
+        "haystack": "steth lido staked ether wsteth wrapped steth wbeth wrapped beacon eth strx staked trx sn0 staked tao (root) susde ethena staked usde clbtc clbtc jitosol jito staked sol khype kinetiq staked hype m-btc merlin's seal btc bnsol binance staked sol reth rocket pool eth busd0 bond usd0 lseth liquid staked eth susdai staked usdai meth mantle staked ether prime hastra prime dsol drift staked sol cbeth coinbase wrapped staked eth jupsol jupiter staked sol dfdvsol dfdv staked sol stkaave staked aave lbtc lombard btc oseth stakewise staked eth liquideth ether.fi liquid eth savax benqi liquid staked avax sthype staked hype msol marinade staked sol eeth ether.fi staked eth inf sanctum infinity psol phantom staked sol sena ethena staked ena frxeth frax ether susd1+ staked usd1+ vsol the vault staked sol jsol jpool staked sol unibtc universal btc ethx stader ethx sfrxeth staked frax ether cdceth crypto.com staked eth sbtc sbtc bbsol bybit staked sol bsol blazestake staked sol stcusd staked cap usd oeth origin ether xsolvbtc solv protocol staked btc gtsol gate staked sol susdx staked axis usd susn staked usn teth treehouse eth hasui haedal staked sui stxrp firelight staked xrp lista lista dao asbnb aster staked bnb susdat saturn susdat hsol helius staked sol sfrxusd frax staked frxusd kmhype kinetiq markets hype vkhype kinetiq earn vault stbtc lorenzo stbtc",
+        "laggard": {
+          "symbol": "UNIBTC",
+          "name": "Universal BTC",
+          "chg": -38.7511
+        }
+      }
+    ]
+  },
+  "sol": {
+    "priceUsd": 56.67,
+    "change24hPct": -3.8768201276112,
+    "marketCapUsd": 33685021937.078865
+  },
+  "solana": {
+    "rpc": "https://api.mainnet-beta.solana.com",
+    "fetchedAt": "2026-12-11T18:58:45.369Z",
+    "epoch": 1111,
+    "slot": 480311359,
+    "epochProgressPct": 83.18,
+    "slotsInEpoch": 432000,
+    "blockHeight": 458318892,
+    "transactionCount": 570769854112,
+    "totalSol": 639073430.240779,
+    "circulatingSol": 594180597.3335114,
+    "nonCirculatingSol": 44892832.90726771,
+    "tps": 1704.7,
+    "validatorsActive": 635,
+    "validatorsDelinquent": 43,
+    "validatorsTotal": 678,
+    "activeStakeSol": 412012351.9015239
+  },
+  "global": {
+    "totalMarketCapUsd": 1735305779930.871,
+    "totalVolumeUsd": 66623025538.77305,
+    "marketCapChange24hPct": -4.098105904072648,
+    "btcDominance": 54.103833962874326,
+    "updatedAt": 1797014541
+  }
+}

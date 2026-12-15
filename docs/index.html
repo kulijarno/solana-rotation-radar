@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solana Rotation Radar — which narratives are gaining share</title>
+<meta name="description" content="Tracked market-share rotation across Solana narratives, from CoinGecko data and Solana onchain stats.">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="index.html"><span class="dot"></span>Solana Rotation Radar</a>
+  <nav>
+    <a href="index.html">Board</a>
+    <a href="wallet.html">Wallet exposure</a>
+    <a href="method.html">Method</a>
+  </nav>
+</header>
+<main>
+  <section class="hero">
+    <div>
+      <h1>Which Solana narratives are gaining share?</h1>
+      <p class="lede">A market-share board across 8 Solana narratives, rebuilt from CoinGecko API data and Solana onchain stats. Share is measured inside the tracked universe, so it answers "where is capital rotating" rather than "is the market up".</p>
+    </div>
+    <div class="solcard">
+      <div class="label">SOL</div>
+      <div class="price">$56.67</div>
+      <div class="chg down">-3.9% 24h</div>
+      <dl>
+        <div><dt>Epoch</dt><dd>1111 <span class="muted">83.18%</span></dd></div>
+        <div><dt>Validators</dt><dd>635</dd></div>
+        <div><dt>Throughput</dt><dd>1,704.7 TPS</dd></div>
+        <div><dt>Circulating</dt><dd>594.18M SOL</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="controls">
+    <div class="segmented" role="tablist" aria-label="Window">
+      <button role="tab" data-window="24h" class="">24 hours</button><button role="tab" data-window="7d" class="active">7 days</button><button role="tab" data-window="30d" class="">30 days</button>
+    </div>
+    <input id="q" type="search" placeholder="Filter narratives or tokens…" aria-label="Filter narratives or tokens">
+    <span class="hint" id="count"></span>
+  </section>
+
+  <section class="board" id="board" aria-live="polite"></section>
+
+  <section class="two">
+    <div class="panel">
+      <h2>How to read this</h2>
+      <p>Each row is one narrative. The filled bar is its share of the tracked universe now. The grey tick marks its share at the start of the selected window, so the gap between the two is the move.</p>
+      <p><strong>Δ share</strong> is the change in percentage points. A narrative can rise in dollars and still lose share, which is the rotation signal this board is built for.</p>
+      <p><a href="method.html">Method and limits →</a></p>
+    </div>
+    <div class="panel">
+      <h2>Solana onchain pulse</h2>
+      <dl class="grid">
+        <div><dt>Epoch</dt><dd>1111</dd></div>
+        <div><dt>Epoch progress</dt><dd>83.18%</dd></div>
+        <div><dt>Slot</dt><dd>480,311,359</dd></div>
+        <div><dt>Validators active</dt><dd>635</dd></div>
+        <div><dt>Delinquent</dt><dd>43</dd></div>
+        <div><dt>Active stake</dt><dd>412.0M SOL</dd></div>
+        <div><dt>Total supply</dt><dd>639.07M SOL</dd></div>
+        <div><dt>Avg throughput</dt><dd>1,704.7 TPS</dd></div>
+      </dl>
+      <p class="muted">Read live from Solana mainnet RPC at build time (https://api.mainnet-beta.solana.com).</p>
+    </div>
+  </section>
+</main>
+<footer class="site">
+  <p><strong>Data:</strong> CoinGecko API (market caps, 24h/7d/30d changes) and Solana mainnet RPC (epoch, validators, throughput, supply). Prices and market caps are point-in-time and refresh when the snapshot is rebuilt.</p>
+  <p>Attribution: market data by <a href="https://www.coingecko.com/en/api">CoinGecko API</a>. Built for the Long Tail hackathon by CoinGecko and Superteam. Not financial advice.</p>
+  <p class="muted">Snapshot 2026-12-11 18:58 UTC · 8 narratives · 480 tokens tracked</p>
+</footer>
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
